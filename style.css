@@ -1,0 +1,290 @@
+:root {
+  --Purple-50: hsl(260, 100%, 95%);
+  --Purple-300: hsl(264, 82%, 80%);
+  --Purple-500: hsl(263, 55%, 52%);
+  --White: hsl(0, 0%, 100%);
+  --Grey-100: hsl(214, 17%, 92%);
+  --Grey-200: hsl(0, 0%, 81%);
+  --Grey-400: hsl(224, 10%, 45%);
+  --Grey-500: hsl(217, 19%, 35%);
+  --Dark-blue: hsl(219, 29%, 14%);
+  --Black: hsl(0, 0%, 7%);
+  --header-size: 16px;
+  --h1-size: 17px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  /* شيل الـ display flex والـ center من هنا مؤقتاً لو عامل مشكلة */
+  min-height: 100vh;
+  background-color: var(--Grey-200);
+  margin: 0;
+  padding: 80px 0; /* ده اللي هيعمل مسافة شيك فوق وتحت الجريد */
+}
+.grid-container {
+  width: 90vw;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5em;
+  padding: 2.5em 0.5em;
+}
+.grid-container .Daniel-Clifford {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+  background-color: var(--Purple-500);
+  border-radius: 15px;
+  padding: 2.5rem 2rem;
+  height: auto;
+}
+.grid-container .Daniel-Clifford .header {
+  display: flex;
+  gap: 1.2em;
+  align-items: center;
+}
+.grid-container .Daniel-Clifford .header .img img {
+  border-radius: 50%;
+  width: auto;
+  height: auto;
+  border: 2px solid var(--Purple-300);
+}
+.grid-container .Daniel-Clifford .header .name {
+  color: var(--Purple-50);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+.grid-container .Daniel-Clifford .header .name h1,
+.grid-container .Daniel-Clifford .header .name p {
+  font-size: var(--header-size);
+  font-weight: 500;
+}
+.grid-container .Daniel-Clifford .content h1 {
+  font-size: 1.1em;
+  color: var(--White);
+  margin-bottom: 25px;
+}
+.grid-container .Daniel-Clifford .content p {
+  color: var(--Purple-50);
+  font-size: 17px;
+}
+.grid-container .Jonathan-Walters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+  background-color: var(--Grey-500);
+  border-radius: 15px;
+  padding: 2.5rem 2rem;
+}
+.grid-container .Jonathan-Walters .header {
+  display: flex;
+  gap: 1.2em;
+  align-items: center;
+}
+.grid-container .Jonathan-Walters .header .img img {
+  border-radius: 50%;
+  width: auto;
+  height: auto;
+  border: 2px solid var(--Grey-400);
+}
+.grid-container .Jonathan-Walters .header .name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+}
+.grid-container .Jonathan-Walters .header .name h1,
+.grid-container .Jonathan-Walters .header .name p {
+  font-weight: 500;
+  font-size: var(--header-size);
+  color: var(--White);
+}
+.grid-container .Jonathan-Walters .header .name p {
+  color: var(--Grey-400);
+}
+.grid-container .Jonathan-Walters .content h1 {
+  color: var(--White);
+  font-size: var(--h1-size);
+  margin-bottom: 1em;
+  line-height: 1.5em;
+  font-weight: 600;
+}
+.grid-container .Jonathan-Walters .content p {
+  color: var(--Grey-100);
+  font-size: 12.7px;
+  line-height: 1.5em;
+}
+.grid-container .Jeanette-Harmon {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  background-color: var(--White);
+  border-radius: 15px;
+  padding: 2.5rem 2rem;
+}
+.grid-container .Jeanette-Harmon .header {
+  display: flex;
+  gap: 1.2em;
+  align-items: center;
+}
+.grid-container .Jeanette-Harmon .header .img img {
+  border-radius: 50%;
+  width: auto;
+  height: auto;
+  border: 2px solid var(--White);
+  filter: blur(3px);
+}
+.grid-container .Jeanette-Harmon .header .name {
+  color: var(--Grey-500);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+.grid-container .Jeanette-Harmon .header .name h1,
+.grid-container .Jeanette-Harmon .header .name p {
+  font-size: var(--header-size);
+  font-weight: 500;
+}
+.grid-container .Jeanette-Harmon .content h1 {
+  font-size: var(--h1-size);
+  width: 88%;
+  padding-left: 0.4em;
+  color: var(--Grey-500);
+  margin-bottom: 25px;
+  line-height: 1.6rem;
+}
+.grid-container .Jeanette-Harmon .content p {
+  color: var(--Grey-400);
+  font-size: 12px;
+  line-height: 1.5em;
+}
+.grid-container .Patrick-Abrams {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+  background-color: var(--Dark-blue);
+  border-radius: 15px;
+  padding: 2.5rem 2rem;
+  height: auto;
+}
+.grid-container .Patrick-Abrams .header {
+  display: flex;
+  gap: 1.2em;
+  align-items: center;
+}
+.grid-container .Patrick-Abrams .header .img img {
+  border-radius: 50%;
+  width: auto;
+  height: auto;
+  border: 2px solid var(--Purple-300);
+}
+.grid-container .Patrick-Abrams .header .name {
+  color: var(--Purple-50);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+.grid-container .Patrick-Abrams .header .name h1,
+.grid-container .Patrick-Abrams .header .name p {
+  font-size: var(--header-size);
+  font-weight: 500;
+}
+.grid-container .Patrick-Abrams .content h1 {
+  font-size: 1.1em;
+  color: var(--White);
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+.grid-container .Patrick-Abrams .content p {
+  color: var(--Purple-50);
+  font-size: 15px;
+  text-align: justify;
+}
+.grid-container .Kira-Whittle {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+  background-color: var(--White);
+  border-radius: 15px;
+  padding: 2.5rem 2rem;
+  height: auto;
+}
+.grid-container .Kira-Whittle .header {
+  display: flex;
+  gap: 1.2em;
+  align-items: center;
+}
+.grid-container .Kira-Whittle .header .img img {
+  border-radius: 50%;
+  width: auto;
+  height: auto;
+  border: 2px solid var(--Dark-White);
+  filter: blur(3px);
+}
+.grid-container .Kira-Whittle .header .name {
+  color: var(--Dark-blue);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+.grid-container .Kira-Whittle .header .name h1,
+.grid-container .Kira-Whittle .header .name p {
+  font-size: var(--header-size);
+  font-weight: 500;
+}
+.grid-container .Kira-Whittle .content h1 {
+  font-size: 1.5em;
+  color: var(--Dark-blue);
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+.grid-container .Kira-Whittle .content p {
+  color: var(--Grey-400);
+  font-size: 1.14em;
+  text-align: justify;
+}
+@media (min-width: 1024px) {
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    align-items: stretch;
+    gap: 2.5em;
+  }
+  .grid-container .Daniel-Clifford {
+    grid-column: span 2;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+  }
+  .grid-container .Jonathan-Walters {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    padding-bottom: 0;
+  }
+  .grid-container .Jonathan-Walters .content h1 {
+    font-size: 1.3rem;
+  }
+  .grid-container .Jonathan-Walters .content p {
+    font-size: 0.9rem;
+  }
+  .grid-container .Kira-Whittle {
+    grid-column: 4;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    grid-row: 1 / span 2;
+  }
+  .grid-container .Patrick-Abrams {
+    grid-column: span 2;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+  }
+  .grid-container .Jeanette-Harmon {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    padding-bottom: 0;
+  }
+  .grid-container .Jeanette-Harmon .content h1 {
+    font-size: 1.3rem;
+  }
+  .grid-container .Jeanette-Harmon .content p {
+    font-size: 1.05rem;
+  }
+}

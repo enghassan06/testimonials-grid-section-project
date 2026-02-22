@@ -1,0 +1,42 @@
+@media (min-width: 1024px) {
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    align-items: stretch;
+    gap: 2.5em;
+  }
+  .grid-container .Daniel-Clifford {
+    grid-column: span 2;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+  }
+  .grid-container .Jonathan-Walters {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    padding-bottom: 0;
+  }
+  .grid-container .Jonathan-Walters .content h1 {
+    font-size: 1.3rem;
+  }
+  .grid-container .Jonathan-Walters .content p {
+    font-size: 0.9rem;
+  }
+  .grid-container .Kira-Whittle {
+    grid-column: 4;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    grid-row: 1 / span 2;
+  }
+  .grid-container .Patrick-Abrams {
+    grid-column: span 2;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+  }
+  .grid-container .Jeanette-Harmon {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    padding-bottom: 0;
+  }
+  .grid-container .Jeanette-Harmon .content h1 {
+    font-size: 1.3rem;
+  }
+  .grid-container .Jeanette-Harmon .content p {
+    font-size: 1.05rem;
+  }
+}
